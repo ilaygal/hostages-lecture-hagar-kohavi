@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+<title>מאחורי הכותרות | הגר כוכבי</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <div id="progress-bar"><div id="progress-fill"></div></div>
+
+  <header id="topbar">
+    <div id="counter"><span id="cur">1</span> / <span id="total">72</span></div>
+    <div id="topbar-title">מאחורי הכותרות</div>
+    <button id="grid-toggle" title="תצוגת כל השקפים (G)">◫ תצוגה כללית</button>
+  </header>
+
+  <main id="stage"></main>
+
+  <button id="prev-btn" class="nav-btn" aria-label="הקודם">›</button>
+  <button id="next-btn" class="nav-btn" aria-label="הבא">‹</button>
+
+  <div id="grid-overlay" class="hidden">
+    <div id="grid-header">
+      <span>כל השקפים</span>
+      <button id="grid-close">✕ סגור</button>
+    </div>
+    <div id="grid-container"></div>
+  </div>
+
+  <div id="hint">← → לניווט &nbsp;|&nbsp; G לתצוגה כללית &nbsp;|&nbsp; F למסך מלא</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

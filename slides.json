@@ -1,0 +1,315 @@
+[
+  {
+    "type": "title",
+    "bg": "slide01_1.jpg",
+    "title": "מאחורי הכותרות",
+    "subtitle": "הגר כוכבי"
+  },
+  {
+    "type": "tagline",
+    "bg": "slide02_1.jpg",
+    "text": "לזכור. לגלות. להבין"
+  },
+  {
+    "type": "image",
+    "bg": "slide03_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide04_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide05_1.jpg"
+  },
+  {
+    "type": "gallery",
+    "images": [
+      "slide06_1.jpg",
+      "slide06_2.jpg",
+      "slide06_3.jpg",
+      "slide06_4.jpg",
+      "slide06_5.jpg",
+      "slide06_6.jpg",
+      "slide06_7.jpg"
+    ],
+    "caption": "7 באוקטובר"
+  },
+  {
+    "type": "gallery",
+    "images": [
+      "slide07_1.jpg",
+      "slide07_2.jpg"
+    ]
+  },
+  {
+    "type": "gallery",
+    "images": [
+      "slide08_1.jpg",
+      "slide08_2.jpg",
+      "slide08_3.jpg"
+    ]
+  },
+  {
+    "type": "image",
+    "bg": "slide09_1.jpg",
+    "caption": "צילומים במצגת: זיו קורן"
+  },
+  {
+    "type": "image",
+    "bg": "slide10_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide11_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide12_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide13_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide14_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide15_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide16_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide17_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide18_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide19_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide20_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide21_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide22_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide23_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide24_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide25_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide26_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide27_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide28_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide29_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide30_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide31_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide32_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide33_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide34_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide35_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide36_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide37_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide38_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide39_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide40_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide41_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide42_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide43_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide44_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide45_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide46_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide47_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide48_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide49_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide50_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide51_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide52_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide53_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide54_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide55_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide56_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide57_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide58_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide59_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide60_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide61_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide62_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide63_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide64_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide65_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide66_1.jpg"
+  },
+  {
+    "type": "gallery",
+    "images": [
+      "slide67_1.jpg",
+      "slide67_2.jpg"
+    ]
+  },
+  {
+    "type": "image",
+    "bg": "slide68_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide69_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide70_1.jpg"
+  },
+  {
+    "type": "image",
+    "bg": "slide71_1.jpg"
+  },
+  {
+    "type": "quote",
+    "text": "סיפורים הם הכוח היחיד בעולם שיכול לנצח את הזמן",
+    "author": "אנדרו מילר",
+    "thanks": "תודה רבה"
+  }
+]
